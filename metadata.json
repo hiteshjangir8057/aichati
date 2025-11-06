@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Ai Chati",
+  "description": "A feature-rich AI application powered by the Gemini API. It supports text, image, and video understanding, multi-modal generation (text, image, video, audio), real-time conversations, and grounding for a comprehensive and interactive AI experience.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
